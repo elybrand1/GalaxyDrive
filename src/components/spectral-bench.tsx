@@ -8,12 +8,7 @@ export function SpectralBench() {
   const current = spectralClasses.find((item) => item.id === id) ?? spectralClasses[4];
 
   return (
-    <div
-      className="rounded-[1.6rem] border border-border bg-card/70 p-5 md:p-8"
-      style={{
-        backgroundImage: `radial-gradient(ellipse at top left, ${current.swatch}22, transparent 55%)`,
-      }}
-    >
+    <div className="rounded-[1.6rem] border border-border bg-card p-5 md:p-8">
       <p className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-brass">
         Temperature, hot to cool
       </p>
@@ -46,7 +41,7 @@ export function SpectralBench() {
           <span
             className="size-16 shrink-0 rounded-full"
             style={{
-              background: `radial-gradient(circle at 35% 35%, #fff, ${current.swatch} 42%, #1a120c 78%)`,
+              background: `radial-gradient(circle at 35% 35%, #fff, ${current.swatch} 42%, #000 78%)`,
               boxShadow: `0 0 40px ${current.swatch}88`,
             }}
             aria-hidden="true"

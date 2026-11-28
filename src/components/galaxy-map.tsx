@@ -47,15 +47,15 @@ export function GalaxyMap() {
           </desc>
           <defs>
             <radialGradient id="diskGlow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor="#e0a45a" stopOpacity="0.35" />
-              <stop offset="42%" stopColor="#f4ecdc" stopOpacity="0.08" />
-              <stop offset="100%" stopColor="#f4ecdc" stopOpacity="0" />
+              <stop offset="0%" stopColor="#ffffff" stopOpacity="0.22" />
+              <stop offset="42%" stopColor="#ffffff" stopOpacity="0.06" />
+              <stop offset="100%" stopColor="#ffffff" stopOpacity="0" />
             </radialGradient>
           </defs>
           <circle
             r="112"
             fill="none"
-            stroke={active === "halo" ? "#8fcfc2" : "#8fcfc2"}
+            stroke="#ffffff"
             strokeOpacity={active === "halo" ? 0.9 : 0.28}
             strokeDasharray="2 3"
             strokeWidth={active === "halo" ? 1.4 : 0.7}
@@ -64,7 +64,7 @@ export function GalaxyMap() {
           <circle
             r="96"
             fill="none"
-            stroke="#f4ecdc"
+            stroke="#ffffff"
             strokeOpacity="0.18"
           />
           {[40, 62, 84].map((radius) => (
@@ -72,14 +72,14 @@ export function GalaxyMap() {
               key={radius}
               r={radius}
               fill="none"
-              stroke="#f4ecdc"
+              stroke="#ffffff"
               strokeOpacity="0.08"
             />
           ))}
           <path
             d={minorA}
             fill="none"
-            stroke="#f4ecdc"
+            stroke="#ffffff"
             strokeWidth="3.2"
             strokeLinecap="round"
             opacity={arm("scutum", 0.16)}
@@ -87,7 +87,7 @@ export function GalaxyMap() {
           <path
             d={minorB}
             fill="none"
-            stroke="#f4ecdc"
+            stroke="#ffffff"
             strokeWidth="3.2"
             strokeLinecap="round"
             opacity={arm("perseus", 0.16)}
@@ -95,7 +95,7 @@ export function GalaxyMap() {
           <path
             d={majorA}
             fill="none"
-            stroke={active === "scutum" ? "#e0a45a" : "#f4ecdc"}
+            stroke="#ffffff"
             strokeWidth={active === "scutum" ? 7 : 5}
             strokeLinecap="round"
             opacity={arm("scutum", 0.34)}
@@ -103,7 +103,7 @@ export function GalaxyMap() {
           <path
             d={majorB}
             fill="none"
-            stroke={active === "perseus" ? "#e0a45a" : "#f4ecdc"}
+            stroke="#ffffff"
             strokeWidth={active === "perseus" ? 7 : 5}
             strokeLinecap="round"
             opacity={arm("perseus", 0.34)}
@@ -111,7 +111,7 @@ export function GalaxyMap() {
           <path
             d="M18 0 Q 36 8 48 18 T 78 42"
             fill="none"
-            stroke={active === "orion" || active === "you" ? "#e0a45a" : "#8fcfc2"}
+            stroke="#ffffff"
             strokeWidth={active === "orion" || active === "you" ? 3.4 : 2}
             strokeLinecap="round"
             opacity={active === "orion" || active === "you" ? 1 : 0.55}
@@ -120,30 +120,30 @@ export function GalaxyMap() {
             rx="36"
             ry="10"
             transform="rotate(-28)"
-            fill={active === "bar" ? "#e0a45a" : "#c4894a"}
+            fill={active === "bar" ? "#ffffff" : "#bdbdbd"}
             opacity={active === "bar" ? 0.95 : 0.75}
           />
           <circle
             r="15"
-            fill={active === "center" || active === "bar" ? "#f0c48a" : "#e7b56e"}
+            fill={active === "center" || active === "bar" ? "#ffffff" : "#d4d4d4"}
             opacity="0.9"
           />
-          <circle r="2.3" fill="#1a120c" />
+          <circle r="2.3" fill="#000000" />
           <circle
             r="4.2"
             fill="none"
-            stroke="#f4ecdc"
+            stroke="#ffffff"
             strokeOpacity={active === "center" ? 0.9 : 0.35}
             strokeWidth="0.6"
           />
           <g className="pulse-dot">
-            <circle cx="50" cy="20" r="3.4" fill="#e0a45a" opacity="0.35" />
+            <circle cx="50" cy="20" r="3.4" fill="#ffffff" opacity="0.35" />
           </g>
-          <circle cx="50" cy="20" r="1.7" fill="#f4ecdc" />
+          <circle cx="50" cy="20" r="1.7" fill="#ffffff" />
           <text
             x="56"
             y="16"
-            fill="#e0a45a"
+            fill="#ffffff"
             fontSize="7"
             fontFamily="ui-sans-serif, system-ui, sans-serif"
           >
