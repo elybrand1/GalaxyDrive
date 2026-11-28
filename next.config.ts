@@ -6,8 +6,8 @@ const nextConfig: NextConfig = {
   // different host, and without this the browser is served a page whose
   // client JavaScript never starts.
   allowedDevOrigins: ["127.0.0.1"],
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components hang inside workerd and Cloudflare answers with error 1101.
+  // OpenNext does not support them yet. The pages are static, so they do not need it.
   turbopack: {
     rules: {
       "*.css": {
